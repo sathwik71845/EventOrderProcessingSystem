@@ -1,0 +1,5 @@
+{"eventId":"E1","timestamp":"2025-08-19T10:00:00Z","eventType":"OrderCreated","orderId":"O1001","customerId":"C001","items":["ItemA","ItemB"],"totalAmount":200.00}
+{"eventId":"E2","timestamp":"2025-08-19T10:05:00Z","eventType":"PaymentReceived","orderId":"O1001","amountPaid":100.00}
+{"eventId":"E3","timestamp":"2025-08-19T10:10:00Z","eventType":"PaymentReceived","orderId":"O1001","amountPaid":100.00}
+{"eventId":"E4","timestamp":"2025-08-19T10:15:00Z","eventType":"ShippingScheduled","orderId":"O1001","shippingDate":"2025-08-20"}
+{"eventId":"E5","timestamp":"2025-08-19T10:20:00Z","eventType":"OrderCancelled","orderId":"O1002","reason":"Customer request"}

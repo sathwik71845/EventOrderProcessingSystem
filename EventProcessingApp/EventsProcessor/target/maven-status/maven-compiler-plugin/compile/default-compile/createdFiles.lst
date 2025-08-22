@@ -1,0 +1,13 @@
+com\precise\Item.class
+com\precise\EventProcessor.class
+com\precise\LogObserver.class
+com\precise\Event.class
+com\precise\Order.class
+com\precise\OrderCreatedEvent.class
+com\precise\AlertObserver.class
+com\precise\EventType.class
+com\precise\OrderCancelledEvent.class
+com\precise\PaymentReceivedEvent.class
+com\precise\Observers.class
+com\precise\ShippingScheduleEvent.class
+com\precise\OrderStatus.class
